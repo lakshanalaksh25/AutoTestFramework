@@ -1,0 +1,7 @@
+{
+  "testName": "GetPostData",
+  "endpoint": "https://jsonplaceholder.typicode.com/posts/1",
+  "description": "Verify API returns 200",
+  "method": "GET",
+  "id": "4279361c"
+}

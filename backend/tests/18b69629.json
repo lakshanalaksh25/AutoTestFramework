@@ -1,0 +1,9 @@
+{
+  "testName": "GetUsers200",
+  "endpoint": "https://httpbin.org/status/200",
+  "description": "Verify 200",
+  "method": "GET",
+  "testType": "API",
+  "framework": "REST-Assured",
+  "id": "18b69629"
+}
